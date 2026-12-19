@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/95 backdrop-blur-xl border border-slate-200/90 rounded-2xl shadow-sm;
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-200 hover:border-[#7C5CFC]/40 hover:shadow-md;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#7C5CFC] to-[#6344E5] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:brightness-110 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-200 hover:bg-slate-50 hover:border-slate-300 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 outline-none transition-all focus:border-[#7C5CFC] focus:ring-2 focus:ring-[#7C5CFC]/20;
+  }
+}
+
+/* Light theme overrides for dark-palette utility classes across pages */
+@layer utilities {
+  .bg-\[\#0B1020\],
+  .bg-\[\#0B1020\]\/80,
+  .bg-\[\#0B1020\]\/85,
+  .bg-\[\#0B1020\]\/70,
+  .bg-\[\#0B1020\]\/60 {
+    background-color: #F8FAFC !important;
+  }
+
+  .bg-\[\#11182B\],
+  .bg-\[\#11182B\]\/80,
+  .bg-\[\#11182B\]\/70,
+  .bg-\[\#11182B\]\/40,
+  .bg-\[\#11182B\]\/30 {
+    background-color: #FFFFFF !important;
+  }
+
+  .bg-\[\#161F36\] {
+    background-color: #F1F5F9 !important;
+  }
+
+  .text-\[\#F8FAFC\],
+  .text-\[\#F8FAFC\]\/90 {
+    color: #0F172A !important;
+  }
+
+  .text-\[\#94A3B8\],
+  .text-\[\#94A3B8\]\/70 {
+    color: #475569 !important;
+  }
+
+  .border-white\/\[0\.08\],
+  .border-white\/\[0\.07\],
+  .border-white\/\[0\.06\],
+  .border-white\/10,
+  .border-white\/20 {
+    border-color: #E2E8F0 !important;
+  }
+
+  .divide-white\/\[0\.06\] > :not([hidden]) ~ :not([hidden]) {
+    border-color: #E2E8F0 !important;
+  }
+
+  .bg-white\/\[0\.02\],
+  .bg-white\/\[0\.03\],
+  .bg-white\/\[0\.04\],
+  .bg-white\/\[0\.05\],
+  .bg-white\/\[0\.06\] {
+    background-color: #F1F5F9 !important;
+  }
+
+  .bg-white\/10 {
+    background-color: #E2E8F0 !important;
+  }
+}
+
+/* Custom subtle light scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

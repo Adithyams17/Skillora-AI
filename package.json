@@ -1,0 +1,13 @@
+{
+  "name": "skillora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skillora AI — AI-powered skill development, career guidance, and technology event discovery MERN platform",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
